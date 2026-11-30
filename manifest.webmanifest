@@ -1,0 +1,54 @@
+{
+  "name": "LayerGryph Budget Planner",
+  "short_name": "Budget",
+  "description": "Know what's left to spend today and this month, see bills coming, and check a purchase before you buy. Works offline; your data stays on your device.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FDFBF3",
+  "theme_color": "#FDFBF3",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add a purchase",
+      "short_name": "Add",
+      "url": "./index.html?sheet=add",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Can I afford this?",
+      "short_name": "Afford?",
+      "url": "./index.html?sheet=afford",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
